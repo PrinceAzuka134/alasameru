@@ -1,0 +1,16 @@
+url: "https://alasameru.com"
+description: The Alasameru Group is a community of people, projects, activities, games, shows, computing, maps, worlds and lots more. The website is a work-in-progress and is incomplete.
+navbar:
+  - title: About
+    path: /about
+  - title: Directory
+    path: /example/
+  - title: Subpage
+    path: /example/subpage
+theme: minima
+markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
